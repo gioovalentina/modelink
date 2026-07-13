@@ -1,0 +1,129 @@
+.navbar {
+  width: 100%;
+  min-height: 70px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: white;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+  gap: 16px;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e48f16;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.navbar-menu {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.nav-button {
+  border: none;
+  background: transparent;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.nav-button:hover {
+  background: #fae9aa;
+}
+
+.nav-button.active {
+  background: #e48f16;
+  color: white;
+}
+
+.back-results-button,
+.logout-button {
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.back-results-button {
+  background: #f97316;
+}
+
+.back-results-button:hover {
+  background: #ea580c;
+}
+
+.logout-button {
+  background: #ef4444;
+}
+
+.logout-button:hover {
+  background: #dc2626;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 14px 18px;
+    justify-content: center;
+  }
+
+  .navbar-logo {
+    width: 100%;
+    text-align: center;
+  }
+
+  .navbar-menu {
+    order: 2;
+    width: 100%;
+  }
+
+  .back-results-button,
+  .logout-button {
+    order: 3;
+  }
+}
+
+@media (max-width: 560px) {
+  .navbar {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .navbar-menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .nav-button {
+    width: 100%;
+    padding: 10px;
+    font-size: 0.85rem;
+  }
+
+  .back-results-button,
+  .logout-button {
+    flex: 1;
+    padding: 10px;
+    font-size: 0.85rem;
+  }
+}
