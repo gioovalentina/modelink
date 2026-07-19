@@ -198,7 +198,7 @@ SUPABASE_URL=...
 SUPABASE_KEY=...
 
 ## Autor
-Giovanna Valentina Esteves
+Giovanna Valentina de Andrade
 
 Kevin Luís Lima
 
